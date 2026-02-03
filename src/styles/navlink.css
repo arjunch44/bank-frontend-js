@@ -1,0 +1,5 @@
+.active {
+  color: var(--text);
+  font-weight: 700;
+}
+

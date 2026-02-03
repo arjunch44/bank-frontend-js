@@ -1,0 +1,125 @@
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji",
+    "Segoe UI Emoji";
+  line-height: 1.4;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  --bg: #0b1020;
+  --card: #111a33;
+  --text: #e8eeff;
+  --muted: #aab4d6;
+  --border: rgba(255, 255, 255, 0.12);
+  --danger: #ff5a6f;
+  --brand: #7aa2ff;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #0b1020;
+    --muted: #4c577a;
+    --border: rgba(9, 16, 32, 0.12);
+    --danger: #b00020;
+    --brand: #2a5cff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.container {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.stack {
+  display: grid;
+  gap: 12px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.btnPrimary {
+  background: var(--brand);
+  border-color: transparent;
+  color: white;
+}
+
+.btnDanger {
+  background: var(--danger);
+  border-color: transparent;
+  color: white;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+}
+
+.error {
+  color: var(--danger);
+}
+
+/* react-router NavLink active class */
+.active {
+  color: var(--text);
+  font-weight: 700;
+}
+
